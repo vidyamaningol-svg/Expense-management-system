@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KVG | Premium Expense Management</title>
+    <meta
+      name="description"
+      content="A premium expense management experience with smart insights, analytics, and financial planning tools."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="loading-overlay" class="loading-overlay">
+      <div class="spinner"></div>
+    </div>
+
+    <header class="site-header">
+      <a href="#home" class="brand">
+        <span class="brand-mark">K</span>
+        <span>KVG</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#companies">Companies</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#" class="nav-pill">Login</a>
+        <a href="#" class="nav-pill register">Register</a>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Smart finance operations for modern teams</p>
+          <h1>Take control of every expense with premium insight.</h1>
+          <p class="hero-text">
+            Track income, manage budgets, review monthly performance, and uncover smarter spending habits in one beautiful portal.
+          </p>
+
+          <form class="hero-search">
+            <input type="text" placeholder="Search budgets, reports, cards..." />
+            <button type="submit">Explore</button>
+          </form>
+
+          <div class="hero-tags">
+            <span><i class="fa-solid fa-sack-dollar"></i> Add income & expenses</span>
+            <span><i class="fa-solid fa-chart-pie"></i> Monthly reports</span>
+            <span><i class="fa-solid fa-chart-column"></i> Budget tracking</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="glass-card dashboard-card">
+            <div class="card-head">
+              <div>
+                <p class="small-label">Financial overview</p>
+                <h3>October 2026</h3>
+              </div>
+              <span class="badge">+12.8%</span>
+            </div>
+            <div class="dashboard-stats">
+              <div>
+                <span>Income</span>
+                <strong>$84.5K</strong>
+              </div>
+              <div>
+                <span>Expenses</span>
+                <strong>$57.2K</strong>
+              </div>
+              <div>
+                <span>Saved</span>
+                <strong>$27.3K</strong>
+              </div>
+            </div>
+            <div class="chart-area">
+              <div class="bars">
+                <span style="height: 48%"></span>
+                <span style="height: 74%"></span>
+                <span style="height: 60%"></span>
+                <span style="height: 85%"></span>
+                <span style="height: 66%"></span>
+              </div>
+              <div class="donut"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="jobs" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured activity</p>
+          <h2>Premium expense opportunities</h2>
+          <p>Explore high-value transactions, invoices, and finance programs aligned with your growth goals.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="info-card reveal">
+            <div class="logo">NC</div>
+            <div class="card-body">
+              <h3>Executive Travel Recovery</h3>
+              <p>Northstar Capital</p>
+              <div class="meta-list">
+                <span><i class="fa-solid fa-location-dot"></i> London</span>
+                <span><i class="fa-solid fa-dollar-sign"></i> $8,400</span>
+                <span><i class="fa-solid fa-building-columns"></i> Business</span>
+              </div>
+            </div>
+            <a href="#" class="btn">Review</a>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="logo">AX</div>
+            <div class="card-body">
+              <h3>Operations Reimbursement</h3>
+              <p>Arctis Exchange</p>
+              <div class="meta-list">
+                <span><i class="fa-solid fa-location-dot"></i> Zurich</span>
+                <span><i class="fa-solid fa-dollar-sign"></i> $5,900</span>
+                <span><i class="fa-solid fa-building-columns"></i> Corporate</span>
+              </div>
+            </div>
+            <a href="#" class="btn">Review</a>
+          </article>
+
+          <article class="info-card reveal">
+            <div class="logo">SL</div>
+            <div class="card-body">
+              <h3>Vendor Approval Queue</h3>
+              <p>Silverline Labs</p>
+              <div class="meta-list">
+                <span><i class="fa-solid fa-location-dot"></i> New York</span>
+                <span><i class="fa-solid fa-dollar-sign"></i> $4,200</span>
+                <span><i class="fa-solid fa-building-columns"></i> Premium</span>
+              </div>
+            </div>
+            <a href="#" class="btn">Review</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="companies" class="section section-alt">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Top partners</p>
+          <h2>Trusted by leading finance teams</h2>
+        </div>
+        <div class="company-grid">
+          <div class="company-card reveal">
+            <div class="company-logo">A</div>
+            <h3>Atlas Bank</h3>
+            <p>Institutional banking</p>
+          </div>
+          <div class="company-card reveal">
+            <div class="company-logo">V</div>
+            <h3>Velora</h3>
+            <p>Global treasury</p>
+          </div>
+          <div class="company-card reveal">
+            <div class="company-logo">N</div>
+            <h3>Nexora</h3>
+            <p>Smart budgeting</p>
+          </div>
+          <div class="company-card reveal">
+            <div class="company-logo">Q</div>
+            <h3>Quillion</h3>
+            <p>Corporate cards</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="categories" class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Popular categories</p>
+          <h2>Organize spending with precision</h2>
+        </div>
+        <div class="category-grid">
+          <article class="category-card reveal">
+            <i class="fa-solid fa-plane"></i>
+            <h3>Travel</h3>
+            <p>Optimized business travel allocation</p>
+          </article>
+          <article class="category-card reveal">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <h3>Procurement</h3>
+            <p>Monitor vendor and inventory costs</p>
+          </article>
+          <article class="category-card reveal">
+            <i class="fa-solid fa-house"></i>
+            <h3>Operations</h3>
+            <p>Streamline recurring overhead</p>
+          </article>
+          <article class="category-card reveal">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Compliance</h3>
+            <p>Stay audit-ready with every entry</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section section-alt">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Bank search</p>
+          <h2>Find the right institution quickly</h2>
+        </div>
+        <div class="search-box reveal">
+          <input type="text" id="bank-search" placeholder="Search bank or card provider" />
+        </div>
+        <div class="bank-grid" id="bank-list">
+          <div class="bank-card reveal" data-name="Royal Blue Bank"><i class="fa-solid fa-building-columns"></i><h3>Royal Blue Bank</h3><p>Premium checking</p></div>
+          <div class="bank-card reveal" data-name="Northstar Capital"><i class="fa-solid fa-landmark"></i><h3>Northstar Capital</h3><p>Business treasury</p></div>
+          <div class="bank-card reveal" data-name="Aurelia Credit"><i class="fa-solid fa-credit-card"></i><h3>Aurelia Credit</h3><p>Corporate cards</p></div>
+          <div class="bank-card reveal" data-name="Vantage Union"><i class="fa-solid fa-university"></i><h3>Vantage Union</h3><p>High-yield savings</p></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Career tips</p>
+          <h2>Finance habits that move your team forward</h2>
+        </div>
+        <div class="tips-grid">
+          <article class="tip-card reveal">
+            <h3>Review weekly</h3>
+            <p>Set aside time each week to reconcile expenses and identify unusual spikes.</p>
+          </article>
+          <article class="tip-card reveal">
+            <h3>Use smart thresholds</h3>
+            <p>Create alerts for overspending and duplicate transaction patterns instantly.</p>
+          </article>
+          <article class="tip-card reveal">
+            <h3>Plan quarterly</h3>
+            <p>Shift from reactive spending to strategic planning with live forecasting.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trusted by finance leaders worldwide</h2>
+        </div>
+        <div class="testimonial-card reveal">
+          <button class="carousel-btn prev" aria-label="Previous testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="testimonial-content">
+            <p id="testimonial-text">“Finora gave our team a calm, confident way to track expenses across five regions.”</p>
+            <div class="testimonial-author">
+              <strong id="testimonial-name">Mina Patel</strong>
+              <span id="testimonial-role">VP of Finance, Aurelia Group</span>
+            </div>
+          </div>
+          <button class="carousel-btn next" aria-label="Next testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="carousel-dots" id="carousel-dots"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Growth snapshot</p>
+          <h2>Performance that feels premium</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <span class="counter" data-target="150">0</span>
+            <p>Active teams</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="counter" data-target="98">0</span>
+            <p>Approval accuracy</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="counter" data-target="42">0</span>
+            <p>Hours saved weekly</p>
+          </div>
+          <div class="stat-card reveal">
+            <span class="counter" data-target="24">0</span>
+            <p>Live insights</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="faq-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Everything you need to know</h2>
+            <p>Useful answers for finance and operations teams getting started.</p>
+          </div>
+          <div class="faq-list reveal">
+            <details open>
+              <summary>Can I track both personal and team budgets?</summary>
+              <p>Yes, Finora helps you organize personal goals and multi-team workflows in one streamlined dashboard.</p>
+            </details>
+            <details>
+              <summary>How quickly can I start using it?</summary>
+              <p>Set up takes only a few minutes, and you can import existing categories and history instantly.</p>
+            </details>
+            <details>
+              <summary>Is the portal suitable for growing companies?</summary>
+              <p>Absolutely. The interface scales from solo founders to large finance departments with ease.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="newsletter-card reveal">
+          <div>
+            <p class="eyebrow">Newsletter</p>
+            <h2>Get premium finance updates in your inbox.</h2>
+          </div>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-alt">
+        <div class="contact-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Contact us</p>
+            <h2>Let’s build a smarter finance experience.</h2>
+            <p>Tell us what you need and our team will get back to you shortly.</p>
+          </div>
+          <form class="contact-form reveal" id="contact-form">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Your email" required />
+            <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+            <button type="submit">Send message</button>
+            <p class="form-feedback" id="form-feedback"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand footer-brand">
+            <span class="brand-mark">F</span>
+            <span>Finora</span>
+          </a>
+          <p>Elegant finance planning, reporting, and expense insights for ambitious teams.</p>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#jobs">Jobs</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i> hello@finora.com</li>
+            <li><i class="fa-solid fa-phone"></i> +1 (800) 555-0142</li>
+            <li><i class="fa-solid fa-location-dot"></i> 283 Harbor Avenue</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Finora. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
